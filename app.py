@@ -88,7 +88,7 @@ def login():
 
 @app.route('/dashboard')
 def dashboard():
-    return "<h1>Success! You are logged in.</h1>"
+    return render_template('dashboard.html')
 
 if __name__ == '__main__':
     with app.app_context():
