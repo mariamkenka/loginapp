@@ -1,0 +1,124 @@
+body {
+  background-color: #f8f9fa;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.35rem;
+  color: #1e3a5f !important;
+}
+
+.brand-app {
+  background-color: #e9ecef;
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-left: 2px;
+  font-weight: 500;
+}
+
+.btn-tasks {
+  background-color: #1e3a5f;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 28px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.btn-tasks:hover {
+  background-color: #152a45;
+}
+
+.task-panel {
+  max-width: 640px;
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+}
+
+.active-banner {
+  background-color: #1e3a5f;
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid #f1f3f5;
+  border-left: 4px solid transparent;
+  background: #fff;
+}
+
+.task:last-child {
+  border-bottom: none;
+}
+
+.task.is-active {
+  border-left-color: #1e3a5f;
+  background: #f5f8fc;
+}
+
+.task.dragging {
+  opacity: 0.4;
+}
+
+.task.drop-target {
+  border-top: 2px solid #1e3a5f;
+}
+
+.drag-handle {
+  cursor: grab;
+  color: #adb5bd;
+}
+
+.task .check {
+  background: none;
+  border: none;
+  color: #adb5bd;
+  font-size: 1.15rem;
+  line-height: 1;
+  padding: 0;
+}
+
+.task.done .check {
+  color: #1e3a5f;
+}
+
+.task .title {
+  flex: 1 1 auto;
+  cursor: text;
+  word-break: break-word;
+}
+
+.task.done .title {
+  text-decoration: line-through;
+  color: #adb5bd;
+}
+
+.task .title-input {
+  flex: 1 1 auto;
+}
+
+.task .est {
+  color: #868e96;
+  font-variant-numeric: tabular-nums;
+  min-width: 2.5rem;
+  text-align: right;
+  cursor: pointer;
+}
+
+.task .est-input {
+  width: 4.5rem;
+}
+
+.add-form input[type="number"] {
+  width: 5rem;
+}
